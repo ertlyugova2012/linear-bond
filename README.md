@@ -7,3 +7,7 @@ outstanding bonds, reserve liability, and per-user positions.
 Compile with solc:
 
 solc --bin --abi LinearBond.sol
+
+The public API includes `buy()`, `redeem()`, and view helpers for terms,
+quotes, reserve surplus, and user positions. The contract has no imports
+and compiles as a single file.
